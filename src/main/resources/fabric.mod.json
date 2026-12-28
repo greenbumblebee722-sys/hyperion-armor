@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperion",
+  "version": "1.2.0",
+  "name": "Hyperion Armor",
+  "environment": "*",
+  "entrypoints": { "main": ["com.hyperion.Hyperion"] },
+  "mixins": ["hyperion.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

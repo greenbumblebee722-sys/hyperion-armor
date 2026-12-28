@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.hyperion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "hyperion.refmap.json",
+  "mixins": ["SwapMixin", "DeathMixin", "EnderSlotMixin", "VillagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
