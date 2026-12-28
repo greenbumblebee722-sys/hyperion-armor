@@ -87,7 +87,7 @@ public class Hyperion implements ModInitializer {
         try {
             Files.write(file(s), claimed);
         } catch (IOException e) {
-            throw new IllegalStateException(e);
+            throw new IllegalStateException(e)
         }
     }
 }
